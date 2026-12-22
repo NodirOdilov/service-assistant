@@ -1,0 +1,1 @@
+{"id": "chatcmpl-587", "object": "chat.completion", "created": 1797803219, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "Модель BZ-210 входит в линейку «Бриз»."}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 892, "completion_tokens": 22, "total_tokens": 914}}

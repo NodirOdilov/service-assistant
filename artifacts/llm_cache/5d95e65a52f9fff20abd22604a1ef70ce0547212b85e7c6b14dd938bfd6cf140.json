@@ -1,0 +1,1 @@
+{"id": "chatcmpl-513", "object": "chat.completion", "created": 1797802901, "model": "qwen3:4b-instruct-2507-q4_K_M", "system_fingerprint": "fp_ollama", "choices": [{"index": 0, "message": {"role": "assistant", "content": "{ \"answer\": \"узел «контроллер»\", \"score\": 8 }"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 252, "completion_tokens": 22, "total_tokens": 274}}
